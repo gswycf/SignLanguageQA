@@ -18,7 +18,7 @@ Nanjing University
 
 [![arXiv](https://img.shields.io/badge/arXiv-2607.27826-b31b1b.svg)](https://arxiv.org/abs/2607.27826)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-SignQA--2026-FFD21E)](https://huggingface.co/datasets/hulala/SignQA-2026)
-[![Code](https://img.shields.io/badge/Code-Coming%20Soon-8A2BE2)](#-todo)
+[![Code](https://img.shields.io/badge/Code-Evaluation%20%26%20Dataloader-8A2BE2)](code/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/gswycf/SignLanguageQA?style=social)](https://github.com/gswycf/SignLanguageQA)
 
 [[Paper PDF]](paper/2607.27826v1.pdf) &nbsp; [[arXiv]](https://arxiv.org/abs/2607.27826) &nbsp; [[Dataset]](https://huggingface.co/datasets/hulala/SignQA-2026)
@@ -34,6 +34,8 @@ From fixed video-to-label mappings to flexible, question-driven sign language un
 </em></p>
 
 ## 🔥 News
+
+- **2026-12-14:** Released standalone evaluation metrics and a dataloader under the MIT license. Model code and checkpoints remain unreleased.
 
 - **2026-08-20:** Project page and paper PDF released.
 - **2026-07-30:** SignQA-2026 annotations released on Hugging Face.
@@ -70,8 +72,8 @@ understanding.
 1. **M1 - Position Reasoning:** identify a gloss at a specified position.
 2. **M2 - Structural Reasoning:** reason about neighboring signs and subsequences.
 3. **M3 - Visual Search:** locate a target gloss or identify non-manual markers.
-4. **M4 - Gloss Recognition:** recover the complete gloss sequence.
-5. **M5 - Translation Understanding:** understand the spoken-language meaning.
+4. **M4 - Translation Understanding:** understand the spoken-language meaning.
+5. **M5 - Gloss Recognition:** recover the complete gloss sequence.
 
 ### Dataset statistics
 
@@ -143,12 +145,22 @@ phoenix14t = load_dataset("hulala/SignQA-2026", "phoenix14t-qa")
 Each annotation contains the source `video_id`, split, dataset, module,
 question-template ID, question, answer, and language.
 
+## 💻 Evaluation and Dataloader
+
+See [code/README.md](code/README.md) for the standalone evaluation tools and
+model-independent dataloader for the public SignQA-2026 annotations.
+The release includes metrics and data loading code only. Model implementations,
+training scripts, checkpoints, and unreleased dataset revisions are not included.
+The code is available under the [MIT license](code/LICENSE); datasets and source
+videos remain subject to their own terms.
+
 ## 📝 TODO
 
 - [x] Release the paper
 - [x] Release SignQA-2026 annotations
 - [x] Release the project page
-- [ ] Release training and evaluation code
+- [x] Release standalone evaluation metrics and dataloader
+- [ ] Release model implementations and training code
 - [ ] Release pretrained checkpoints
 - [ ] Release detailed preprocessing instructions
 

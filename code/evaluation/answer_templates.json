@@ -1,0 +1,1871 @@
+{
+  "common_templates": {
+    "no_gloss": {
+      "zh": [
+        "没有可用的gloss序列。",
+        "当前没有gloss序列可用。",
+        "未找到可用的gloss序列。",
+        "gloss序列为空或缺失。"
+      ],
+      "de": [
+        "Keine Gloss-Sequenz verfügbar.",
+        "Es ist keine Gloss-Sequenz verfügbar.",
+        "Keine Gloss-Sequenz vorhanden.",
+        "Es liegt keine Gloss-Sequenz vor."
+      ],
+      "en": [
+        "No gloss sequence available.",
+        "No gloss sequence is available.",
+        "No gloss sequence was found.",
+        "Gloss sequence is unavailable."
+      ]
+    }
+  },
+  "patterns": [
+    {
+      "id": 1,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "第一个gloss是{gloss}。",
+            "序列开头的gloss是{gloss}。",
+            "起始gloss为{gloss}。",
+            "开头那个gloss是{gloss}。"
+          ],
+          "de": [
+            "Das erste Gloss ist {gloss}.",
+            "Am Anfang steht {gloss}.",
+            "Das Gloss zu Beginn lautet {gloss}.",
+            "Als erstes erscheint {gloss}."
+          ],
+          "en": [
+            "The first gloss is {gloss}.",
+            "At the start, the gloss is {gloss}.",
+            "The opening gloss is {gloss}.",
+            "{gloss} is the first gloss in the sequence."
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "最后一个gloss是{gloss}。",
+            "序列结尾的gloss是{gloss}。",
+            "最后的gloss为{gloss}。",
+            "这段手语收尾的gloss是{gloss}。"
+          ],
+          "de": [
+            "Das letzte Gloss ist {gloss}.",
+            "Am Ende steht {gloss}.",
+            "Das Schluss-Gloss lautet {gloss}.",
+            "Als letztes erscheint {gloss}."
+          ],
+          "en": [
+            "The last gloss is {gloss}.",
+            "At the end, the gloss is {gloss}.",
+            "The final gloss is {gloss}.",
+            "{gloss} is the last gloss in the sequence."
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "第{pos}个gloss是{gloss}。",
+            "位置{pos}处的gloss是{gloss}。",
+            "第{pos}步对应的gloss为{gloss}。",
+            "第{pos}位的gloss是{gloss}。"
+          ],
+          "de": [
+            "Das Gloss an Position {pos} ist {gloss}.",
+            "An Position {pos} steht {gloss}.",
+            "Das {pos}. Gloss lautet {gloss}.",
+            "Bei Schritt {pos} ist das Gloss {gloss}."
+          ],
+          "en": [
+            "The gloss at position {pos} is {gloss}.",
+            "At position {pos}, the gloss is {gloss}.",
+            "The {pos}-th gloss is {gloss}.",
+            "Position {pos} corresponds to {gloss}."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，序号必须为正整数。",
+            "位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Position {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Die Angabe {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting starts at 1.",
+            "The index {pos} is not a valid position.",
+            "Position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，位置{pos}超出范围。",
+            "请求的位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法取到第{pos}个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse, Position {pos} liegt außerhalb.",
+            "Position {pos} überschreitet die Sequenzlänge ({length}).",
+            "Die Sequenz ist {length} Glosse lang, Position {pos} ist nicht vorhanden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so position {pos} is out of range.",
+            "Position {pos} exceeds the sequence length ({length}).",
+            "The sequence length is {length}; position {pos} does not exist."
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "前三个gloss是{seq}。",
+            "序列开头的三个gloss分别是{seq}。",
+            "最开始的三个gloss为{seq}。",
+            "开头三项gloss是{seq}。"
+          ],
+          "de": [
+            "Die ersten drei Glosse sind: {seq}.",
+            "Am Anfang stehen die drei Glosse: {seq}.",
+            "Die ersten drei Glosse lauten {seq}.",
+            "Die Anfangssequenz (3) ist {seq}."
+          ],
+          "en": [
+            "The first three glosses are: {seq}.",
+            "The first three glosses in the sequence are {seq}.",
+            "At the beginning, the three glosses are {seq}.",
+            "The opening three glosses are {seq}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列少于三个gloss：{seq}。",
+            "该序列不足三个gloss，仅有：{seq}。",
+            "序列长度不到3个gloss：{seq}。",
+            "gloss不足三个，当前为：{seq}。"
+          ],
+          "de": [
+            "Die Sequenz hat weniger als drei Glosse: {seq}.",
+            "Weniger als drei Glosse vorhanden: {seq}.",
+            "Die Sequenz ist kürzer als drei Glosse: {seq}.",
+            "Es gibt weniger als drei Glosse: {seq}."
+          ],
+          "en": [
+            "The sequence has fewer than three glosses: {seq}.",
+            "There are fewer than three glosses in the sequence: {seq}.",
+            "The sequence is shorter than three glosses: {seq}.",
+            "Only a short sequence is available (fewer than three glosses): {seq}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "最后三个gloss是{seq}。",
+            "序列末尾的三个gloss是{seq}。",
+            "最后三项gloss为{seq}。",
+            "收尾的三个gloss分别是{seq}。"
+          ],
+          "de": [
+            "Die letzten drei Glosse sind: {seq}.",
+            "Am Ende stehen die drei Glosse: {seq}.",
+            "Die letzten drei Glosse lauten {seq}.",
+            "Die Endsequenz (3) ist {seq}."
+          ],
+          "en": [
+            "The last three glosses are: {seq}.",
+            "The final three glosses in the sequence are {seq}.",
+            "At the end, the three glosses are {seq}.",
+            "The closing three glosses are {seq}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列少于三个gloss：{seq}。",
+            "该序列不足三个gloss，仅有：{seq}。",
+            "序列长度不到3个gloss：{seq}。",
+            "gloss不足三个，当前为：{seq}。"
+          ],
+          "de": [
+            "Die Sequenz hat weniger als drei Glosse: {seq}.",
+            "Weniger als drei Glosse vorhanden: {seq}.",
+            "Die Sequenz ist kürzer als drei Glosse: {seq}.",
+            "Es gibt weniger als drei Glosse: {seq}."
+          ],
+          "en": [
+            "The sequence has fewer than three glosses: {seq}.",
+            "There are fewer than three glosses in the sequence: {seq}.",
+            "The sequence is shorter than three glosses: {seq}.",
+            "Only a short sequence is available (fewer than three glosses): {seq}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "中间的gloss是{gloss}。",
+            "序列正中间的gloss是{gloss}。",
+            "位于中间位置的gloss为{gloss}。",
+            "中间那个gloss是{gloss}。"
+          ],
+          "de": [
+            "Das mittlere Gloss ist {gloss}.",
+            "In der Mitte steht {gloss}.",
+            "Das Gloss in der Mitte lautet {gloss}.",
+            "Das mittig stehende Gloss ist {gloss}."
+          ],
+          "en": [
+            "The middle gloss is {gloss}.",
+            "In the middle, the gloss is {gloss}.",
+            "The gloss in the middle position is {gloss}.",
+            "{gloss} is the gloss in the middle."
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "从末尾数，该位置是{gloss}。",
+            "从末尾往前数，对应的gloss是{gloss}。",
+            "倒着数，这一位的gloss是{gloss}。",
+            "按倒序计数，该位置的gloss为{gloss}。"
+          ],
+          "de": [
+            "Vom Ende gezählt steht dort {gloss}.",
+            "Rückwärts gezählt steht dort {gloss}.",
+            "Vom Ende aus gerechnet ist es {gloss}.",
+            "Wenn man vom Ende zählt, lautet das Gloss {gloss}."
+          ],
+          "en": [
+            "Counting from the end, the gloss is {gloss}.",
+            "From the end, the gloss at that position is {gloss}.",
+            "If you count backwards, the gloss there is {gloss}.",
+            "In reverse order, that position corresponds to {gloss}."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "倒数位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，倒数计数必须为正整数。",
+            "倒数位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Die Angabe {pos} ist ungültig; vom Ende wird ab 1 gezählt.",
+            "Position {pos} ist keine gültige Rückwärts-Position.",
+            "Rückwärtszählung beginnt bei 1, {pos} ist ungültig."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting from the end starts at 1.",
+            "The index {pos} is not a valid reverse position.",
+            "Reverse counting starts at 1, so {pos} is invalid."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，倒数第{pos}个超出范围。",
+            "倒数位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法倒数到第{pos}个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse; Position {pos} vom Ende ist außerhalb.",
+            "Position {pos} vom Ende überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen gibt es kein {pos}-tes Gloss vom Ende."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so the {pos}-th from the end is out of range.",
+            "Position {pos} from the end exceeds the sequence length ({length}).",
+            "With {length} glosses, there is no {pos}-th gloss from the end."
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "序列四分之一位置的gloss是{gloss}。",
+            "在序列约四分之一处的gloss是{gloss}。",
+            "序列前四分之一位置对应的gloss为{gloss}。",
+            "四分之一处出现的gloss是{gloss}。"
+          ],
+          "de": [
+            "Das Gloss an der Viertelposition ist {gloss}.",
+            "An der Viertelposition steht {gloss}.",
+            "Das Gloss bei etwa einem Viertel der Sequenz ist {gloss}.",
+            "Bei einem Viertel der Länge lautet das Gloss {gloss}."
+          ],
+          "en": [
+            "The gloss at the quarter position is {gloss}.",
+            "At roughly one quarter of the sequence, the gloss is {gloss}.",
+            "The gloss around the 1/4 point is {gloss}.",
+            "{gloss} appears at the quarter point."
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "module": "Positioning",
+      "answers": {
+        "main": {
+          "zh": [
+            "序列四分之三位置的gloss是{gloss}。",
+            "在序列约四分之三处的gloss是{gloss}。",
+            "序列后四分之一附近的gloss是{gloss}。",
+            "大约到四分之三位置时出现的gloss是{gloss}。"
+          ],
+          "de": [
+            "Das Gloss an der Dreiviertelposition ist {gloss}.",
+            "An der Dreiviertelposition steht {gloss}.",
+            "Das Gloss bei etwa drei Vierteln der Sequenz ist {gloss}.",
+            "Rund bei 3/4 der Länge lautet das Gloss {gloss}."
+          ],
+          "en": [
+            "The gloss at the three-quarter position is {gloss}.",
+            "At roughly three quarters of the sequence, the gloss is {gloss}.",
+            "The gloss around the 3/4 point is {gloss}.",
+            "{gloss} appears at the three-quarter point."
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "module": "Structure",
+      "answers": {
+        "after": {
+          "zh": [
+            "{g}后面是{next}。",
+            "在{g}之后的是{next}。",
+            "{g}的下一个gloss是{next}。",
+            "{g}后面紧接着{next}。"
+          ],
+          "de": [
+            "Nach {g} folgt {next}.",
+            "Auf {g} kommt {next}.",
+            "Direkt nach {g} steht {next}.",
+            "Das Gloss nach {g} ist {next}."
+          ],
+          "en": [
+            "The gloss after {g} is {next}.",
+            "After {g} comes {next}.",
+            "Immediately after {g} is {next}.",
+            "{next} follows {g}."
+          ]
+        },
+        "after_last": {
+          "zh": [
+            "{g}是最后一个gloss，它后面没有其他gloss。",
+            "{g}已经是最后一个gloss了，后面没有了。",
+            "{g}位于序列末尾，后面不再有gloss。",
+            "到{g}就结束了，之后没有其他gloss。"
+          ],
+          "de": [
+            "{g} ist das letzte Gloss; es folgt nichts mehr.",
+            "{g} steht am Ende, danach kommt kein weiteres Gloss.",
+            "{g} ist das Schluss-Gloss, danach folgt nichts.",
+            "Nach {g} kommt nichts mehr."
+          ],
+          "en": [
+            "{g} is the last gloss; nothing follows it.",
+            "{g} is the final gloss, so nothing comes after it.",
+            "{g} appears at the end of the sequence.",
+            "The sequence ends with {g}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g}在序列中出现多次，无法确定你指的是哪一次。",
+            "因为{g}出现不止一次，问题存在歧义。",
+            "{g}有多处出现，需指明具体位置才能回答。"
+          ],
+          "de": [
+            "{g} kommt mehrfach in der Sequenz vor, daher ist unklar, welche Stelle gemeint ist.",
+            "Da {g} mehrfach vorkommt, ist die Frage mehrdeutig.",
+            "{g} erscheint an mehreren Stellen; ohne genaue Position ist die Antwort unklar."
+          ],
+          "en": [
+            "{g} appears multiple times in the sequence, so it's unclear which occurrence you mean.",
+            "Because {g} occurs more than once, the question is ambiguous.",
+            "{g} shows up in multiple positions; please specify which one."
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "module": "Structure",
+      "answers": {
+        "before": {
+          "zh": [
+            "{g}前面是{prev}。",
+            "在{g}之前的是{prev}。",
+            "{g}的前一个gloss是{prev}。",
+            "{g}前面紧挨着{prev}。"
+          ],
+          "de": [
+            "Vor {g} steht {prev}.",
+            "Vor {g} kommt {prev}.",
+            "Direkt vor {g} steht {prev}.",
+            "Das Gloss vor {g} ist {prev}."
+          ],
+          "en": [
+            "The gloss before {g} is {prev}.",
+            "Before {g} comes {prev}.",
+            "Immediately before {g} is {prev}.",
+            "{prev} precedes {g}."
+          ]
+        },
+        "before_first": {
+          "zh": [
+            "{g}是第一个gloss，前面没有其他gloss。",
+            "{g}已经在开头了，前面没有gloss。",
+            "{g}位于序列起始，之前不再有gloss。",
+            "到{g}之前没有内容，它就是第一个gloss。"
+          ],
+          "de": [
+            "{g} ist das erste Gloss; davor steht nichts.",
+            "{g} steht am Anfang, davor gibt es kein Gloss.",
+            "{g} ist das Anfangs-Gloss, davor kommt nichts.",
+            "Vor {g} steht nichts mehr, es ist das erste Gloss."
+          ],
+          "en": [
+            "{g} is the first gloss; nothing precedes it.",
+            "{g} is the opening gloss, so nothing comes before it.",
+            "{g} appears at the start of the sequence.",
+            "The sequence begins with {g}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g}在序列中出现多次，无法确定你指的是哪一次。",
+            "因为{g}出现不止一次，问题存在歧义。",
+            "{g}有多处出现，需指明具体位置才能回答。"
+          ],
+          "de": [
+            "{g} kommt mehrfach in der Sequenz vor, daher ist unklar, welche Stelle gemeint ist.",
+            "Da {g} mehrfach vorkommt, ist die Frage mehrdeutig.",
+            "{g} erscheint an mehreren Stellen; ohne genaue Position ist die Antwort unklar."
+          ],
+          "en": [
+            "{g} appears multiple times in the sequence, so it's unclear which occurrence you mean.",
+            "Because {g} occurs more than once, the question is ambiguous.",
+            "{g} shows up in multiple positions; please specify which one."
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "倒数第二个gloss是{gloss}。",
+            "倒数第二个gloss为{gloss}。",
+            "末尾倒数第二项gloss是{gloss}。",
+            "倒数第2个gloss是{gloss}。"
+          ],
+          "de": [
+            "Das vorletzte Gloss ist {gloss}.",
+            "An zweiter Stelle von hinten steht {gloss}.",
+            "Das Gloss vor dem letzten lautet {gloss}.",
+            "Vor dem letzten steht {gloss}."
+          ],
+          "en": [
+            "The penultimate gloss is {gloss}.",
+            "The second-to-last gloss is {gloss}.",
+            "Right before the final gloss is {gloss}.",
+            "{gloss} is the gloss just before the last one."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短。",
+            "这段序列太短了。",
+            "gloss数量不足，无法回答。",
+            "序列长度不够。"
+          ],
+          "de": [
+            "Sequenz zu kurz.",
+            "Die Sequenz ist zu kurz.",
+            "Zu kurze Sequenz.",
+            "Die Sequenz reicht dafür nicht aus."
+          ],
+          "en": [
+            "Sequence too short.",
+            "The sequence is too short.",
+            "Too short to answer.",
+            "The sequence isn't long enough."
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "第二个gloss是{gloss}。",
+            "序列中的第2个gloss为{gloss}。",
+            "第二项gloss是{gloss}。",
+            "紧接开头之后的gloss是{gloss}。"
+          ],
+          "de": [
+            "Das zweite Gloss ist {gloss}.",
+            "An zweiter Stelle steht {gloss}.",
+            "Das Gloss auf Position 2 lautet {gloss}.",
+            "Als zweites erscheint {gloss}."
+          ],
+          "en": [
+            "The second gloss is {gloss}.",
+            "At position 2, the gloss is {gloss}.",
+            "{gloss} is the second gloss in the sequence.",
+            "The gloss right after the first one is {gloss}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短。",
+            "这段序列太短了。",
+            "gloss数量不足，无法回答。",
+            "序列长度不够。"
+          ],
+          "de": [
+            "Sequenz zu kurz.",
+            "Die Sequenz ist zu kurz.",
+            "Zu kurze Sequenz.",
+            "Die Sequenz reicht dafür nicht aus."
+          ],
+          "en": [
+            "Sequence too short.",
+            "The sequence is too short.",
+            "Too short to answer.",
+            "The sequence isn't long enough."
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "从第{start}位到第{end}位的gloss序列是{seq}。",
+            "第{start}到第{end}位的gloss依次为{seq}。",
+            "位置{start}到{end}之间的gloss片段是{seq}。",
+            "从{start}到{end}这几步的gloss是{seq}。"
+          ],
+          "de": [
+            "Von Position {start} bis {end} sind die Glosse: {seq}.",
+            "Die Glosse von Position {start} bis {end} lauten: {seq}.",
+            "Zwischen Position {start} und {end} stehen die Glosse: {seq}.",
+            "Der Abschnitt {start}–{end} lautet: {seq}."
+          ],
+          "en": [
+            "From position {start} to {end}, the glosses are: {seq}.",
+            "The glosses from position {start} to {end} are {seq}.",
+            "Between positions {start} and {end}, we have {seq}.",
+            "The segment {start}-{end} is {seq}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短，无法形成三元组。",
+            "gloss数量不足，无法取出三元组。",
+            "这段序列太短，取不了三个连续gloss。",
+            "长度不够，无法构成三元组。"
+          ],
+          "de": [
+            "Sequenz zu kurz für ein Trigramm.",
+            "Die Sequenz ist zu kurz, um ein Trigramm zu bilden.",
+            "Zu kurz für drei aufeinanderfolgende Glosse.",
+            "Die Länge reicht nicht für ein Trigramm."
+          ],
+          "en": [
+            "Sequence too short for a trigram.",
+            "The sequence is too short to form a trigram.",
+            "Not enough glosses to extract three consecutive tokens.",
+            "Too short to make a trigram."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "起始位置{pos}无效，序号应从1开始。",
+            "第{pos}位不是有效起点，序号必须为正整数。",
+            "起始位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Die Startposition {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Startposition {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Start position {pos} is invalid; counting starts at 1.",
+            "Position {pos} is not a valid start index.",
+            "Start position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，起始位置{pos}超出范围。",
+            "起始位置{pos}超过了序列长度（{length}），无法取三元组。",
+            "该序列长{length}个gloss，不能从第{pos}位开始取三个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse; Startposition {pos} liegt außerhalb.",
+            "Startposition {pos} überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen kann man kein Trigramm ab Position {pos} bilden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so start position {pos} is out of range.",
+            "Start position {pos} exceeds the sequence length ({length}).",
+            "With {length} glosses, you can't form a trigram starting at {pos}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "module": "Structure",
+      "answers": {
+        "after": {
+          "zh": [
+            "{g}后面是{next}。",
+            "在{g}之后的是{next}。",
+            "{g}的下一个gloss是{next}。",
+            "{g}后面紧接着{next}。"
+          ],
+          "de": [
+            "Nach {g} folgt {next}.",
+            "Auf {g} kommt {next}.",
+            "Direkt nach {g} steht {next}.",
+            "Das Gloss nach {g} ist {next}."
+          ],
+          "en": [
+            "The gloss after {g} is {next}.",
+            "After {g} comes {next}.",
+            "Immediately after {g} is {next}.",
+            "{next} follows {g}."
+          ]
+        },
+        "after_last": {
+          "zh": [
+            "{g}是最后一个gloss，它后面没有其他gloss。",
+            "{g}已经是最后一个gloss了，后面没有了。",
+            "{g}位于序列末尾，后面不再有gloss。",
+            "到{g}就结束了，之后没有其他gloss。"
+          ],
+          "de": [
+            "{g} ist das letzte Gloss; es folgt nichts mehr.",
+            "{g} steht am Ende, danach kommt kein weiteres Gloss.",
+            "{g} ist das Schluss-Gloss, danach folgt nichts.",
+            "Nach {g} kommt nichts mehr."
+          ],
+          "en": [
+            "{g} is the last gloss; nothing follows it.",
+            "{g} is the final gloss, so nothing comes after it.",
+            "{g} appears at the end of the sequence.",
+            "The sequence ends with {g}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g}在序列中出现多次，无法确定你指的是哪一次。",
+            "因为{g}出现不止一次，问题存在歧义。",
+            "{g}有多处出现，需指明具体位置才能回答。"
+          ],
+          "de": [
+            "{g} kommt mehrfach in der Sequenz vor, daher ist unklar, welche Stelle gemeint ist.",
+            "Da {g} mehrfach vorkommt, ist die Frage mehrdeutig.",
+            "{g} erscheint an mehreren Stellen; ohne genaue Position ist die Antwort unklar."
+          ],
+          "en": [
+            "{g} appears multiple times in the sequence, so it's unclear which occurrence you mean.",
+            "Because {g} occurs more than once, the question is ambiguous.",
+            "{g} shows up in multiple positions; please specify which one."
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "module": "Structure",
+      "answers": {
+        "before": {
+          "zh": [
+            "{g}前面是{prev}。",
+            "在{g}之前的是{prev}。",
+            "{g}的前一个gloss是{prev}。",
+            "{g}前面紧挨着{prev}。"
+          ],
+          "de": [
+            "Vor {g} steht {prev}.",
+            "Vor {g} kommt {prev}.",
+            "Direkt vor {g} steht {prev}.",
+            "Das Gloss vor {g} ist {prev}."
+          ],
+          "en": [
+            "The gloss before {g} is {prev}.",
+            "Before {g} comes {prev}.",
+            "Immediately before {g} is {prev}.",
+            "{prev} precedes {g}."
+          ]
+        },
+        "before_first": {
+          "zh": [
+            "{g}是第一个gloss，前面没有其他gloss。",
+            "{g}已经在开头了，前面没有gloss。",
+            "{g}位于序列起始，之前不再有gloss。",
+            "到{g}之前没有内容，它就是第一个gloss。"
+          ],
+          "de": [
+            "{g} ist das erste Gloss; davor steht nichts.",
+            "{g} steht am Anfang, davor gibt es kein Gloss.",
+            "{g} ist das Anfangs-Gloss, davor kommt nichts.",
+            "Vor {g} steht nichts mehr, es ist das erste Gloss."
+          ],
+          "en": [
+            "{g} is the first gloss; nothing precedes it.",
+            "{g} is the opening gloss, so nothing comes before it.",
+            "{g} appears at the start of the sequence.",
+            "The sequence begins with {g}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g}在序列中出现多次，无法确定你指的是哪一次。",
+            "因为{g}出现不止一次，问题存在歧义。",
+            "{g}有多处出现，需指明具体位置才能回答。"
+          ],
+          "de": [
+            "{g} kommt mehrfach in der Sequenz vor, daher ist unklar, welche Stelle gemeint ist.",
+            "Da {g} mehrfach vorkommt, ist die Frage mehrdeutig.",
+            "{g} erscheint an mehreren Stellen; ohne genaue Position ist die Antwort unklar."
+          ],
+          "en": [
+            "{g} appears multiple times in the sequence, so it's unclear which occurrence you mean.",
+            "Because {g} occurs more than once, the question is ambiguous.",
+            "{g} shows up in multiple positions; please specify which one."
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "module": "Structure",
+      "answers": {
+        "between": {
+          "zh": [
+            "在{g1}和{g2}之间出现的gloss是{mid}。",
+            "{g1}与{g2}之间的gloss有：{mid}。",
+            "夹在{g1}和{g2}中间的是{mid}。",
+            "{g1}后到{g2}前之间依次为{mid}。"
+          ],
+          "de": [
+            "Zwischen {g1} und {g2} erscheinen: {mid}.",
+            "Zwischen {g1} und {g2} stehen die Glosse: {mid}.",
+            "Im Abschnitt zwischen {g1} und {g2} kommt {mid} vor.",
+            "Dazwischen lautet die Sequenz: {mid}."
+          ],
+          "en": [
+            "Between {g1} and {g2} we see: {mid}.",
+            "The glosses between {g1} and {g2} are {mid}.",
+            "In between {g1} and {g2}, we have {mid}.",
+            "{mid} appears between {g1} and {g2}."
+          ]
+        },
+        "none_between": {
+          "zh": [
+            "{g1}和{g2}之间没有其他gloss。",
+            "{g1}后面直接就是{g2}，中间没有gloss。",
+            "{g1}与{g2}相邻，中间无其他gloss。",
+            "在{g1}和{g2}之间没有夹着gloss。"
+          ],
+          "de": [
+            "Zwischen {g1} und {g2} liegt kein weiteres Gloss.",
+            "{g1} und {g2} stehen direkt nebeneinander.",
+            "Nach {g1} kommt unmittelbar {g2}.",
+            "Dazwischen gibt es keine weiteren Glosse."
+          ],
+          "en": [
+            "There is no gloss between {g1} and {g2}.",
+            "{g1} and {g2} are adjacent with nothing in between.",
+            "{g2} comes right after {g1}.",
+            "No other gloss appears between {g1} and {g2}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短。",
+            "这段序列太短了。",
+            "gloss数量不足，无法回答。",
+            "序列长度不够。"
+          ],
+          "de": [
+            "Sequenz zu kurz.",
+            "Die Sequenz ist zu kurz.",
+            "Zu kurze Sequenz.",
+            "Die Sequenz reicht dafür nicht aus."
+          ],
+          "en": [
+            "Sequence too short.",
+            "The sequence is too short.",
+            "Too short to answer.",
+            "The sequence isn't long enough."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g1}或{g2}。",
+            "序列里找不到{g1}或{g2}。",
+            "这段gloss序列缺少{g1}或{g2}。",
+            "至少有一个gloss（{g1}/{g2}）不在序列中。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g1} oder {g2} nicht.",
+            "Mindestens eines der Glosse {g1} oder {g2} kommt nicht vor.",
+            "In der Sequenz fehlt {g1} oder {g2}.",
+            "Die Sequenz enthält nicht sowohl {g1} als auch {g2}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g1} or {g2}.",
+            "At least one of {g1} or {g2} is missing from the sequence.",
+            "I can't find {g1} or {g2} in the gloss list.",
+            "The sequence doesn't include both {g1} and {g2}."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g1}或{g2}在序列中出现多次，区间不唯一。",
+            "由于{g1}、{g2}都有多次出现，无法确定唯一片段。",
+            "{g1}和{g2}的出现位置不唯一，结果存在歧义。"
+          ],
+          "de": [
+            "Da {g1} oder {g2} mehrfach vorkommt, ist der Bereich nicht eindeutig.",
+            "Weil {g1} und {g2} mehrfach erscheinen, gibt es keine eindeutige Spanne.",
+            "Die Positionen von {g1} und {g2} sind mehrfach; der Abschnitt ist mehrdeutig."
+          ],
+          "en": [
+            "Because {g1} or {g2} appears multiple times, the span is not unique.",
+            "Since {g1} and {g2} occur multiple times, the result is ambiguous.",
+            "The positions of {g1} and {g2} are not unique, so the span is ambiguous."
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "module": "Structure",
+      "answers": {
+        "neighbors": {
+          "zh": [
+            "{left}和{right}夹在{g}两侧。",
+            "{g}两侧分别是{left}和{right}。",
+            "{g}前后紧挨着{left}与{right}。",
+            "在{g}左右相邻的gloss是{left}和{right}。"
+          ],
+          "de": [
+            "{left} und {right} umgeben {g}.",
+            "{g} wird von {left} und {right} flankiert.",
+            "Links und rechts von {g} stehen {left} und {right}.",
+            "Direkt neben {g} stehen {left} und {right}."
+          ],
+          "en": [
+            "{left} and {right} surround {g}.",
+            "{g} is between {left} and {right}.",
+            "Right before and after {g} are {left} and {right}.",
+            "{left} and {right} are the immediate neighbors of {g}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短，无法找到两侧邻居。",
+            "序列太短，无法同时给出左右邻居。",
+            "长度不够，无法确定左右相邻gloss。",
+            "gloss数量不足，无法确定两侧邻居。"
+          ],
+          "de": [
+            "Sequenz zu kurz für zwei Nachbarn um ein Gloss.",
+            "Die Sequenz ist zu kurz, um beide Nachbarn zu bestimmen.",
+            "Zu kurze Sequenz, um links und rechts ein Gloss zu finden.",
+            "Nicht genug Glosse, um zwei Nachbarn zu haben."
+          ],
+          "en": [
+            "Sequence too short to have two neighbors around a gloss.",
+            "The sequence is too short to identify both neighbors.",
+            "Not enough glosses to have left and right neighbors.",
+            "Too short to determine the surrounding glosses."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g}在序列中出现多次，无法确定你指的是哪一次。",
+            "因为{g}出现不止一次，问题存在歧义。",
+            "{g}有多处出现，需指明具体位置才能回答。"
+          ],
+          "de": [
+            "{g} kommt mehrfach in der Sequenz vor, daher ist unklar, welche Stelle gemeint ist.",
+            "Da {g} mehrfach vorkommt, ist die Frage mehrdeutig.",
+            "{g} erscheint an mehreren Stellen; ohne genaue Position ist die Antwort unklar."
+          ],
+          "en": [
+            "{g} appears multiple times in the sequence, so it's unclear which occurrence you mean.",
+            "Because {g} occurs more than once, the question is ambiguous.",
+            "{g} shows up in multiple positions; please specify which one."
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "第{pos}个gloss前面的gloss是{gloss}。",
+            "在第{pos}个gloss之前的是{gloss}。",
+            "位置{pos}前一项gloss为{gloss}。",
+            "第{pos}位的前一个gloss是{gloss}。"
+          ],
+          "de": [
+            "Das Gloss vor Position {pos} ist {gloss}.",
+            "Vor Position {pos} steht {gloss}.",
+            "Das vorherige Gloss (vor {pos}) lautet {gloss}.",
+            "An der Stelle vor {pos} ist {gloss}."
+          ],
+          "en": [
+            "The gloss before position {pos} is {gloss}.",
+            "Right before position {pos} is {gloss}.",
+            "The previous gloss (before {pos}) is {gloss}.",
+            "{gloss} appears immediately before position {pos}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短。",
+            "这段序列太短了。",
+            "gloss数量不足，无法回答。",
+            "序列长度不够。"
+          ],
+          "de": [
+            "Sequenz zu kurz.",
+            "Die Sequenz ist zu kurz.",
+            "Zu kurze Sequenz.",
+            "Die Sequenz reicht dafür nicht aus."
+          ],
+          "en": [
+            "Sequence too short.",
+            "The sequence is too short.",
+            "Too short to answer.",
+            "The sequence isn't long enough."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，序号必须为正整数。",
+            "位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Position {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Die Angabe {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting starts at 1.",
+            "The index {pos} is not a valid position.",
+            "Position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "none_before": {
+          "zh": [
+            "第1个gloss之前没有gloss了。",
+            "第一个gloss前面没有任何gloss。",
+            "这是开头位置，没有前一个gloss。",
+            "位置1之前不存在gloss。"
+          ],
+          "de": [
+            "Vor dem ersten Gloss gibt es kein Gloss.",
+            "Das ist das erste Gloss; davor steht nichts.",
+            "An Position 1 gibt es kein vorheriges Gloss.",
+            "Es gibt kein Gloss vor dem ersten."
+          ],
+          "en": [
+            "There is no gloss before the first one.",
+            "This is the first gloss, so nothing comes before it.",
+            "At position 1, there is no previous gloss.",
+            "No gloss precedes the first one."
+          ]
+        },
+        "len_short": {
+          "zh": [
+            "这段手语只有{length}个gloss。",
+            "该序列长度为{length}个gloss。",
+            "总共只有{length}个gloss。",
+            "这段gloss序列仅包含{length}个gloss。"
+          ],
+          "de": [
+            "Diese Sequenz hat nur {length} Glosse.",
+            "Die Sequenz umfasst insgesamt {length} Glosse.",
+            "Es gibt insgesamt nur {length} Glosse.",
+            "Die Länge der Sequenz beträgt {length} Glosse."
+          ],
+          "en": [
+            "This sequence has only {length} glosses.",
+            "The sequence contains just {length} glosses.",
+            "There are only {length} glosses in total.",
+            "The sequence length is {length} glosses."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，位置{pos}超出范围。",
+            "请求的位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法取到第{pos}个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse, Position {pos} liegt außerhalb.",
+            "Position {pos} überschreitet die Sequenzlänge ({length}).",
+            "Die Sequenz ist {length} Glosse lang, Position {pos} ist nicht vorhanden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so position {pos} is out of range.",
+            "Position {pos} exceeds the sequence length ({length}).",
+            "The sequence length is {length}; position {pos} does not exist."
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "第{pos}个gloss后面的gloss是{gloss}。",
+            "在第{pos}个gloss之后的是{gloss}。",
+            "位置{pos}后一项gloss为{gloss}。",
+            "第{pos}位的下一个gloss是{gloss}。"
+          ],
+          "de": [
+            "Das Gloss nach Position {pos} ist {gloss}.",
+            "Nach Position {pos} steht {gloss}.",
+            "Das nächste Gloss (nach {pos}) lautet {gloss}.",
+            "An der Stelle nach {pos} ist {gloss}."
+          ],
+          "en": [
+            "The gloss after position {pos} is {gloss}.",
+            "Right after position {pos} is {gloss}.",
+            "The next gloss (after {pos}) is {gloss}.",
+            "{gloss} appears immediately after position {pos}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短。",
+            "这段序列太短了。",
+            "gloss数量不足，无法回答。",
+            "序列长度不够。"
+          ],
+          "de": [
+            "Sequenz zu kurz.",
+            "Die Sequenz ist zu kurz.",
+            "Zu kurze Sequenz.",
+            "Die Sequenz reicht dafür nicht aus."
+          ],
+          "en": [
+            "Sequence too short.",
+            "The sequence is too short.",
+            "Too short to answer.",
+            "The sequence isn't long enough."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，序号必须为正整数。",
+            "位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Position {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Die Angabe {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting starts at 1.",
+            "The index {pos} is not a valid position.",
+            "Position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "len_short": {
+          "zh": [
+            "这段手语只有{length}个gloss。",
+            "该序列长度为{length}个gloss。",
+            "总共只有{length}个gloss。",
+            "这段gloss序列仅包含{length}个gloss。"
+          ],
+          "de": [
+            "Diese Sequenz hat nur {length} Glosse.",
+            "Die Sequenz umfasst insgesamt {length} Glosse.",
+            "Es gibt insgesamt nur {length} Glosse.",
+            "Die Länge der Sequenz beträgt {length} Glosse."
+          ],
+          "en": [
+            "This sequence has only {length} glosses.",
+            "The sequence contains just {length} glosses.",
+            "There are only {length} glosses in total.",
+            "The sequence length is {length} glosses."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，位置{pos}超出范围。",
+            "请求的位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法取到第{pos}个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse, Position {pos} liegt außerhalb.",
+            "Position {pos} überschreitet die Sequenzlänge ({length}).",
+            "Die Sequenz ist {length} Glosse lang, Position {pos} ist nicht vorhanden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so position {pos} is out of range.",
+            "Position {pos} exceeds the sequence length ({length}).",
+            "The sequence length is {length}; position {pos} does not exist."
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "从该位置到结尾的序列：{seq}。",
+            "从这里往后直到结尾是{seq}。",
+            "该位置之后的gloss序列是{seq}。",
+            "从当前位置到末尾依次为{seq}。"
+          ],
+          "de": [
+            "Sequenz von dort bis zum Ende: {seq}.",
+            "Von dieser Position bis zum Ende lautet die Sequenz: {seq}.",
+            "Ab hier bis zum Ende: {seq}.",
+            "Der Rest der Sequenz ist {seq}."
+          ],
+          "en": [
+            "Sequence from there to end: {seq}.",
+            "From that position to the end, the sequence is {seq}.",
+            "From here to the end: {seq}.",
+            "The remaining sequence is {seq}."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，序号必须为正整数。",
+            "位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Position {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Die Angabe {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting starts at 1.",
+            "The index {pos} is not a valid position.",
+            "Position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，位置{pos}超出范围。",
+            "请求的位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法从第{pos}位开始。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse, Position {pos} liegt außerhalb.",
+            "Position {pos} überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen gibt es keine Sequenz ab Position {pos}."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so position {pos} is out of range.",
+            "Position {pos} exceeds the sequence length ({length}).",
+            "With {length} glosses, there is no suffix starting at {pos}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "module": "Structure",
+      "answers": {
+        "main": {
+          "zh": [
+            "从开始到该位置的序列：{seq}。",
+            "从序列开头一直到这里是{seq}。",
+            "到该位置为止的gloss序列是{seq}。",
+            "从起点到当前位置依次为{seq}。"
+          ],
+          "de": [
+            "Sequenz vom Start bis dorthin: {seq}.",
+            "Vom Anfang bis zu dieser Position lautet die Sequenz: {seq}.",
+            "Bis hierher ist die Sequenz: {seq}.",
+            "Die Sequenz vom Start bis hier ist {seq}."
+          ],
+          "en": [
+            "Sequence from start to there: {seq}.",
+            "From the start up to that position, the sequence is {seq}.",
+            "Up to this point, the sequence is {seq}.",
+            "The sequence from the beginning to here is {seq}."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "位置{pos}无效，序号应从1开始。",
+            "第{pos}个这样的说法不成立，序号必须为正整数。",
+            "位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Position {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Die Angabe {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Position {pos} is invalid; counting starts at 1.",
+            "The index {pos} is not a valid position.",
+            "Position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，位置{pos}超出范围。",
+            "请求的位置{pos}超过了序列长度（{length}）。",
+            "该序列长{length}个gloss，无法截取到第{pos}位。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse, Position {pos} liegt außerhalb.",
+            "Position {pos} überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen gibt es kein Präfix bis Position {pos}."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so position {pos} is out of range.",
+            "Position {pos} exceeds the sequence length ({length}).",
+            "With {length} glosses, there is no prefix ending at {pos}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "module": "VisualSearching",
+      "answers": {
+        "main": {
+          "zh": [
+            "{g}第一次出现在第{pos}位。",
+            "{g}首次出现的位置是第{pos}位。",
+            "第一次看到{g}是在第{pos}个gloss。",
+            "{g}第一次出现于位置{pos}。"
+          ],
+          "de": [
+            "Das erste Auftreten von {g} ist an Position {pos}.",
+            "{g} erscheint erstmals an Position {pos}.",
+            "Zum ersten Mal kommt {g} bei Position {pos} vor.",
+            "Die erste Stelle für {g} ist Position {pos}."
+          ],
+          "en": [
+            "The first occurrence of {g} is at position {pos}.",
+            "{g} first appears at position {pos}.",
+            "The earliest occurrence of {g} is position {pos}.",
+            "We see {g} for the first time at position {pos}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "module": "VisualSearching",
+      "answers": {
+        "main": {
+          "zh": [
+            "{g}最后一次出现在第{pos}位。",
+            "{g}最近一次出现的位置是第{pos}位。",
+            "最后一次看到{g}是在第{pos}个gloss。",
+            "{g}最后一次出现于位置{pos}。"
+          ],
+          "de": [
+            "Das letzte Auftreten von {g} ist an Position {pos}.",
+            "{g} erscheint zuletzt an Position {pos}.",
+            "Zum letzten Mal kommt {g} bei Position {pos} vor.",
+            "Die letzte Stelle für {g} ist Position {pos}."
+          ],
+          "en": [
+            "The last occurrence of {g} is at position {pos}.",
+            "{g} appears for the last time at position {pos}.",
+            "The latest occurrence of {g} is position {pos}.",
+            "We see {g} last at position {pos}."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g}。",
+            "在这段gloss序列里找不到{g}。",
+            "该序列里没有出现{g}。",
+            "这段手语不包含{g}这个gloss。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g} nicht.",
+            "{g} kommt in der Gloss-Sequenz nicht vor.",
+            "In der Sequenz ist {g} nicht enthalten.",
+            "Die Sequenz hat kein {g}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g}.",
+            "{g} does not appear in the gloss sequence.",
+            "I can't find {g} in the sequence.",
+            "{g} is not present in the gloss list."
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "module": "VisualSearching",
+      "answers": {
+        "main": {
+          "zh": [
+            "从第{pos}个gloss开始的二元组是{seq}。",
+            "从第{pos}位开始的连续两个gloss是{seq}。",
+            "以第{pos}个gloss为起点的二元组为{seq}。",
+            "从位置{pos}起的二元组是{seq}。"
+          ],
+          "de": [
+            "Das Bigramm ab Position {pos} lautet: {seq}.",
+            "Von Position {pos} aus sind die nächsten zwei Glosse: {seq}.",
+            "Der Zweier-Abschnitt ab Position {pos} ist {seq}.",
+            "Ab {pos} lautet das Bigramm {seq}."
+          ],
+          "en": [
+            "The bigram from position {pos} is: {seq}.",
+            "Starting at position {pos}, the two-gloss span is {seq}.",
+            "The bigram beginning at {pos} is {seq}.",
+            "From position {pos}, the next two glosses are {seq}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短，无法形成二元组。",
+            "gloss数量不足，无法取两个连续gloss。",
+            "这段序列太短，取不了二元组。",
+            "长度不够，无法得到二元组。"
+          ],
+          "de": [
+            "Sequenz zu kurz für ein Bigramm.",
+            "Die Sequenz ist zu kurz, um ein Bigramm zu bilden.",
+            "Zu kurz für zwei aufeinanderfolgende Glosse.",
+            "Die Länge reicht nicht für ein Bigramm."
+          ],
+          "en": [
+            "Sequence too short for a bigram.",
+            "The sequence is too short to form a bigram.",
+            "Not enough glosses to extract two consecutive tokens.",
+            "Too short to make a bigram."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "起始位置{pos}无效，序号应从1开始。",
+            "第{pos}位不是有效起点，序号必须为正整数。",
+            "起始位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Die Startposition {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Startposition {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Start position {pos} is invalid; counting starts at 1.",
+            "Position {pos} is not a valid start index.",
+            "Start position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，起始位置{pos}超出范围。",
+            "起始位置{pos}超过了序列长度（{length}），无法取二元组。",
+            "该序列长{length}个gloss，不能从第{pos}位开始取两个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse; Startposition {pos} liegt außerhalb.",
+            "Startposition {pos} überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen kann man kein Bigramm ab Position {pos} bilden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so start position {pos} is out of range.",
+            "Start position {pos} exceeds the sequence length ({length}).",
+            "With {length} glosses, you can't form a bigram starting at {pos}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "module": "VisualSearching",
+      "answers": {
+        "main": {
+          "zh": [
+            "从第{pos}个gloss开始的三元组是{seq}。",
+            "从第{pos}位开始的连续三个gloss是{seq}。",
+            "以第{pos}个gloss为起点的三元组为{seq}。",
+            "从位置{pos}起的三元组是{seq}。"
+          ],
+          "de": [
+            "Das Trigramm ab Position {pos} lautet: {seq}.",
+            "Von Position {pos} aus sind die nächsten drei Glosse: {seq}.",
+            "Der Dreier-Abschnitt ab Position {pos} ist {seq}.",
+            "Ab {pos} lautet das Trigramm {seq}."
+          ],
+          "en": [
+            "The trigram from position {pos} is: {seq}.",
+            "Starting at position {pos}, the three-gloss span is {seq}.",
+            "The trigram beginning at {pos} is {seq}.",
+            "From position {pos}, the next three glosses are {seq}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短，无法形成三元组。",
+            "gloss数量不足，无法取出三元组。",
+            "这段序列太短，取不了三个连续gloss。",
+            "长度不够，无法构成三元组。"
+          ],
+          "de": [
+            "Sequenz zu kurz für ein Trigramm.",
+            "Die Sequenz ist zu kurz, um ein Trigramm zu bilden.",
+            "Zu kurz für drei aufeinanderfolgende Glosse.",
+            "Die Länge reicht nicht für ein Trigramm."
+          ],
+          "en": [
+            "Sequence too short for a trigram.",
+            "The sequence is too short to form a trigram.",
+            "Not enough glosses to extract three consecutive tokens.",
+            "Too short to make a trigram."
+          ]
+        },
+        "invalid_n": {
+          "zh": [
+            "起始位置{pos}无效，序号应从1开始。",
+            "第{pos}位不是有效起点，序号必须为正整数。",
+            "起始位置{pos}不合法，计数从1开始。"
+          ],
+          "de": [
+            "Die Startposition {pos} ist ungültig; die Zählung beginnt bei 1.",
+            "Startposition {pos} ist keine gültige Position.",
+            "Position {pos} ist nicht zulässig (Zählung ab 1)."
+          ],
+          "en": [
+            "Start position {pos} is invalid; counting starts at 1.",
+            "Position {pos} is not a valid start index.",
+            "Start position {pos} is not valid (positions start at 1)."
+          ]
+        },
+        "out_of_range": {
+          "zh": [
+            "序列只有{length}个gloss，起始位置{pos}超出范围。",
+            "起始位置{pos}超过了序列长度（{length}），无法取三元组。",
+            "该序列长{length}个gloss，不能从第{pos}位开始取三个。"
+          ],
+          "de": [
+            "Die Sequenz hat nur {length} Glosse; Startposition {pos} liegt außerhalb.",
+            "Startposition {pos} überschreitet die Sequenzlänge ({length}).",
+            "Mit {length} Glossen kann man kein Trigramm ab Position {pos} bilden."
+          ],
+          "en": [
+            "The sequence has only {length} glosses, so start position {pos} is out of range.",
+            "Start position {pos} exceeds the sequence length ({length}).",
+            "With {length} glosses, you can't form a trigram starting at {pos}."
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "module": "VisualSearching",
+      "answers": {
+        "span_ok": {
+          "zh": [
+            "同时包含{g1}和{g2}的最短连续片段为{seq}。",
+            "包含{g1}与{g2}的最短区间是{seq}。",
+            "把{g1}和{g2}都包含进去的最短片段是{seq}。",
+            "最短的连续片段（同时含{g1}和{g2}）是{seq}。"
+          ],
+          "de": [
+            "Die kürzeste Spanne mit {g1} und {g2} ist: {seq}.",
+            "Der kürzeste Abschnitt, der {g1} und {g2} enthält, ist {seq}.",
+            "Die kleinste zusammenhängende Sequenz mit {g1} und {g2} lautet: {seq}.",
+            "Die kürzeste zusammenhängende Spanne mit {g1} und {g2} ist {seq}."
+          ],
+          "en": [
+            "The shortest span containing {g1} and {g2} is: {seq}.",
+            "The shortest contiguous segment that includes {g1} and {g2} is {seq}.",
+            "The minimal span covering {g1} and {g2} is {seq}.",
+            "The smallest contiguous subsequence containing both {g1} and {g2} is {seq}."
+          ]
+        },
+        "nonexistent": {
+          "zh": [
+            "没有连续子序列能同时包含{g1}和{g2}。",
+            "找不到同时包含{g1}和{g2}的连续片段。",
+            "不存在能同时涵盖{g1}和{g2}的连续子序列。",
+            "无法找到同时含{g1}与{g2}的连续片段。"
+          ],
+          "de": [
+            "Es gibt keine zusammenhängende Teilsequenz, die sowohl {g1} als auch {g2} enthält.",
+            "Keine zusammenhängende Teilsequenz enthält sowohl {g1} als auch {g2}.",
+            "Es existiert kein zusammenhängender Abschnitt, der {g1} und {g2} gleichzeitig enthält.",
+            "Eine zusammenhängende Sequenz mit beiden ({g1} und {g2}) gibt es nicht."
+          ],
+          "en": [
+            "No contiguous subsequence contains both {g1} and {g2}.",
+            "There is no contiguous segment that includes both {g1} and {g2}.",
+            "I can't find a continuous span that contains {g1} and {g2} together.",
+            "No single continuous span covers both {g1} and {g2}."
+          ]
+        },
+        "too_short": {
+          "zh": [
+            "序列过短，无法同时包含两个gloss。",
+            "序列太短，无法同时覆盖两个gloss。",
+            "gloss数量不足，无法同时包含两个gloss。",
+            "长度不够，无法在同一片段里同时包含两个gloss。"
+          ],
+          "de": [
+            "Sequenz zu kurz, um beide Glosse zu enthalten.",
+            "Die Sequenz ist zu kurz, um beide Glosse abzudecken.",
+            "Zu kurze Sequenz, um zwei Glosse gleichzeitig zu enthalten.",
+            "Nicht genug Glosse, um beide zu enthalten."
+          ],
+          "en": [
+            "Sequence too short to contain both glosses.",
+            "The sequence is too short to include both glosses.",
+            "Not enough glosses to contain two targets at once.",
+            "Too short to cover both glosses in one span."
+          ]
+        },
+        "not_found": {
+          "zh": [
+            "这句手语的gloss序列中不包含{g1}或{g2}。",
+            "序列里找不到{g1}或{g2}。",
+            "这段gloss序列缺少{g1}或{g2}。",
+            "至少有一个gloss（{g1}/{g2}）不在序列中。"
+          ],
+          "de": [
+            "Die Gloss-Sequenz enthält {g1} oder {g2} nicht.",
+            "Mindestens eines der Glosse {g1} oder {g2} kommt nicht vor.",
+            "In der Sequenz fehlt {g1} oder {g2}.",
+            "Die Sequenz enthält nicht sowohl {g1} als auch {g2}."
+          ],
+          "en": [
+            "The gloss sequence does not contain {g1} or {g2}.",
+            "At least one of {g1} or {g2} is missing from the sequence.",
+            "I can't find {g1} or {g2} in the gloss list.",
+            "The sequence doesn't include both {g1} and {g2}."
+          ]
+        },
+        "ambiguous": {
+          "zh": [
+            "{g1}或{g2}在序列中出现多次，区间不唯一。",
+            "由于{g1}、{g2}都有多次出现，无法确定唯一片段。",
+            "{g1}和{g2}的出现位置不唯一，结果存在歧义。"
+          ],
+          "de": [
+            "Da {g1} oder {g2} mehrfach vorkommt, ist der Bereich nicht eindeutig.",
+            "Weil {g1} und {g2} mehrfach erscheinen, gibt es keine eindeutige Spanne.",
+            "Die Positionen von {g1} und {g2} sind mehrfach; der Abschnitt ist mehrdeutig."
+          ],
+          "en": [
+            "Because {g1} or {g2} appears multiple times, the span is not unique.",
+            "Since {g1} and {g2} occur multiple times, the result is ambiguous.",
+            "The positions of {g1} and {g2} are not unique, so the span is ambiguous."
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "module": "VisualSearching",
+      "answers": {
+        "yes": {
+          "zh": [
+            "结合手语者的面部表情，这是一句疑问句。",
+            "从面部表情来看，这是在提问。",
+            "结合非手控特征判断，这是疑问句。",
+            "看表情，这里表达的是疑问语气。"
+          ],
+          "de": [
+            "Auf Basis der Mimik ist dies ein Fragesatz.",
+            "Anhand der Mimik wirkt das wie eine Frage.",
+            "Die nicht-manuellen Marker deuten auf eine Frage hin.",
+            "Vom Gesichtsausdruck her ist es eine Frage."
+          ],
+          "en": [
+            "Based on facial cues, this is a question.",
+            "From the facial expression, it seems to be a question.",
+            "Non-manual markers suggest this is a question.",
+            "Judging by the face, they're asking a question."
+          ]
+        },
+        "no": {
+          "zh": [
+            "结合手语者的面部表情，这不是一句疑问句。",
+            "从面部表情来看，这并不是在提问。",
+            "结合非手控特征判断，并非疑问句。",
+            "看表情，这里不是疑问语气。"
+          ],
+          "de": [
+            "Auf Basis der Mimik ist dies kein Fragesatz.",
+            "Anhand der Mimik wirkt das nicht wie eine Frage.",
+            "Die nicht-manuellen Marker sprechen gegen eine Frage.",
+            "Vom Gesichtsausdruck her ist es keine Frage."
+          ],
+          "en": [
+            "Based on facial cues, this is not a question.",
+            "From the facial expression, it doesn't seem to be a question.",
+            "Non-manual markers suggest this is not a question.",
+            "Judging by the face, they're not asking a question."
+          ]
+        },
+        "not_applicable": {
+          "zh": [
+            "此问题不适用于该数据集。",
+            "该问题在此数据集上不适用。",
+            "当前数据集不支持该类问题。",
+            "这个问题不适合用这个数据集来回答。"
+          ],
+          "de": [
+            "Diese Frage passt nicht zu diesem Datensatz.",
+            "Diese Frage ist für diesen Datensatz nicht geeignet.",
+            "Für diesen Datensatz ist dieses Muster nicht anwendbar.",
+            "Diese Fragestellung ist in diesem Datensatz nicht vorgesehen."
+          ],
+          "en": [
+            "Pattern not applicable to this dataset.",
+            "This pattern is not applicable for this dataset.",
+            "This question type doesn't apply to the current dataset.",
+            "This dataset is not suitable for this pattern."
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "module": "SLT",
+      "answers": {
+        "missing": {
+          "zh": [
+            "缺少对应的口语文本。",
+            "没有提供对应的口语句子。",
+            "未找到对应的口语文本。",
+            "口语文本标注缺失。"
+          ],
+          "de": [
+            "Keine entsprechende Lautsprache verfügbar.",
+            "Kein entsprechender gesprochener Text verfügbar.",
+            "Es liegt kein gesprochener Text vor.",
+            "Keine Lautsprache-Referenz vorhanden."
+          ],
+          "en": [
+            "No spoken text available.",
+            "No corresponding spoken text was provided.",
+            "I can't find a spoken-text reference.",
+            "Spoken text annotation is missing."
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "module": "CSLR",
+      "answers": {
+        "missing": {
+          "zh": [
+            "没有gloss可用。",
+            "缺少gloss序列。",
+            "未提供gloss标注。",
+            "gloss为空，无法输出。"
+          ],
+          "de": [
+            "Keine Glosse verfügbar.",
+            "Keine Glosse vorhanden.",
+            "Es sind keine Glosse verfügbar.",
+            "Keine Gloss-Annotationen vorhanden."
+          ],
+          "en": [
+            "No glosses available.",
+            "No gloss annotations were found.",
+            "Gloss sequence is missing.",
+            "There are no glosses to output."
+          ]
+        }
+      }
+    }
+  ]
+}

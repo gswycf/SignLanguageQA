@@ -1,0 +1,36 @@
+# Local backups and working material must never be published.
+/tmp/
+
+# This release contains only the dataloader and standalone evaluation.
+# New top-level code directories require an explicit release decision.
+/code/*
+!/code/README.md
+!/code/LICENSE
+!/code/dataloader/
+!/code/evaluation/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.env
+.env.*
+provider.toml
+*credentials*
+
+# Source videos, model weights, stores and research archives.
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+*.lmdb
+*.zip
+*.tar
+*.tar.gz
+*.bundle
